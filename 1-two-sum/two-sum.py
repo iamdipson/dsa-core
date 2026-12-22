@@ -1,22 +1,30 @@
 class Solution:
     def twoSum(self, nums: list[int], target: int) -> list[int]:
+
         seen = {}
 
+        # 2,7,11,15
+        # 2 index 0, enumerate
+        # 7 index 1, enumerate
         for i, num in enumerate(nums):
-            #calc required number to reach target
-            #example: [2,7,11] target = 9
-            #example: 9 - num[i]
-            #example: 9 - 2 = 7
-            #example: 9 - 7 = 2
-            comp = target - num
 
-            # check if required num already in dict
-            # example: comp = 7, not seen yet
-            # example: comp = 2, yes [0,1]
+            # 2,7,11,15
+            # num = 2
+            # comp = 9 - 7
+            # 2 = 9 - 7
+            # comp = 2
+            comp = target - num
+            
+            #comp in seen
+            #is 2 in seen
+            # yes 2 in seen 
             if comp in seen:
+                # return index of 2 and 7
+                # 0,1
                 return [seen[comp], i]
             
-            #otherwise track the curr num
+            # seen[2] = 0
+            # {2:0}, i saw 2 at 0
             seen[num] = i
         
         return []
