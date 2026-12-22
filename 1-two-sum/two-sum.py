@@ -1,6 +1,8 @@
 class Solution:
     def twoSum(self, nums: list[int], target: int) -> list[int]:
-
+        #hello this is a new comment
+        # moving forward i will add space and time complexity for 
+        # beggiiners to understand the code better
         seen = {}
 
         # 2,7,11,15
