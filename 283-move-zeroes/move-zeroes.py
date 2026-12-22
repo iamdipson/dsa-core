@@ -4,12 +4,17 @@ class Solution:
         Do not return anything, modify nums in-place instead.
         """
 
-        left = 0
+        # adding all the non 0 to the left instead
+        l = 0
+        # go through the nums list
         for right in range(len(nums)):
-            
+            # if nums[i] is not zero
             if nums[right]:
-                nums[left], nums[right] = nums[right], nums[left]
 
-                left += 1
+                # 0,1,0,3,12
+                # swap 0 and 1
+                # 1,0,0,3,12
+                nums[l], nums[right] = nums[right], nums[l]
+                l += 1
             
         return nums
